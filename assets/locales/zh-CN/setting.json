@@ -1,0 +1,18 @@
+{
+    "setting.title": "设置",
+    "setting.language": "语言",
+    "setting.theme": "主题",
+    "setting.data.open": "打开应用数据保存位置",
+    "setting.data.open_failed": "无法打开应用数据目录。",
+    "setting.language.auto": "自动",
+    "setting.theme.auto": "自动",
+    "setting.language.en-US": "English",
+    "setting.language.zh-CN": "简体中文",
+    "setting.theme.light": "浅色",
+    "setting.theme.dark": "深色",
+    "setting.menu.file": "文件",
+    "setting.menu.exit": "退出",
+    "setting.menu.help": "帮助",
+    "setting.menu.about": "关于",
+    "setting.menu.about_qt": "关于 Qt"
+}
